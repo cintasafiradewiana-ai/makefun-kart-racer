@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Bay Grand Prix — a kart racer</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1220;display:grid;place-items:center;
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#e8f4f1}
+  main{text-align:center}
+  h1{font-size:22px;margin:10px 0 2px;color:#ffe9b0;letter-spacing:.04em}
+  p{margin:2px 0 10px;color:#bfe3d8;font-size:14px}
+  canvas{width:min(1280px,98vw);height:auto;border-radius:14px;
+    box-shadow:0 18px 60px rgba(0,0,0,.55);background:#1d2b53}
+</style>
+</head>
+<body>
+<main>
+  <h1>🏮 Lantern Bay Grand Prix</h1>
+  <p>8 karts · 3 laps · items, drift mini-turbos and a pier shortcut. Cross the finish first!</p>
+  <canvas id="game" width="1280" height="800"></canvas>
+</main>
+<script type="module" src="./main-game.js"></script>
+</body>
+</html>
